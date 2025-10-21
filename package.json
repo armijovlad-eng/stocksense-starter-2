@@ -1,0 +1,13 @@
+{
+  "name": "stocksense-starter",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "services/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:web": "pnpm --filter @stocksense/web dev",
+    "dev:api": "pnpm --filter @stocksense/api dev"
+  }
+}
